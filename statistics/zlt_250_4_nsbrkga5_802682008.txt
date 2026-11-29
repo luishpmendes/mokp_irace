@@ -7,45 +7,45 @@ Iterations limit: 4294967295
 Initial individuals: 0
 Maximum number of solutions: 500
 Maximum number of snapshots: 30
-Factor at which the time between snapshots are increased: 1.24676
+Factor at which the time between snapshots are increased: 1.27221
 Factor at which the iterations between snapshots are increased: 1
-Number of iterations: 2026
+Number of iterations: 4600
 Solutions obtained: 500
-Solving time: 300.037
+Solving time: 300.043
 Number of snapshots: 30
-Time next snapshot: 300.061
-Time when the last snapshot was taken: 300.026
+Time next snapshot: 300.126
+Time when the last snapshot was taken: 300.035
 Number of iteration of the next snapshot: 4294967295
-Iteration when the last snapshot was taken: 2026
-Number of individuals in each population: 436
-Minimum percentage of individuals to become the elite set: 0.02
-Maximum percentage of individuals to become the elite set: 0.15
-Mutation probability: 0.11
-Mutation distribution: 13.66
-Number of total parents for mating: 3
-Number of elite parents for mating: 1
-Type of bias that will be used: EXPONENTIAL
-Type of diversity that will be used: POWER_MEAN_BASED
+Iteration when the last snapshot was taken: 4600
+Number of individuals in each population: 496
+Minimum percentage of individuals to become the elite set: 0.17
+Maximum percentage of individuals to become the elite set: 0.42
+Mutation probability: 0.06
+Mutation distribution: 20.9
+Number of total parents for mating: 2
+Number of elite parents for mating: 2
+Type of bias that will be used: SQRT
+Type of diversity that will be used: AVERAGE_DISTANCE_TO_CENTROID
 Type of crossover that will be used: ROULETTE
-Number of independent parallel populations: 5
-Interval at which the elite solutions are exchanged between populations: 23
-Number of elite individuals to be exchanged between populations: 71
+Number of independent parallel populations: 4
+Interval at which the elite solutions are exchanged between populations: 435
+Number of elite individuals to be exchanged between populations: 59
 Type of path relink that will be used: BINARY_SEARCH
 Distance function used in path relinking: HAMMING
-Percentage of the path to be computed: 0.06
-Interval at which the path relink is applied: 575
-Interval at which the populations are shaken: 239
-The intensity of the shaking: 0.39
-The distribution of the shaking: 76.25
+Percentage of the path to be computed: 1
+Interval at which the path relink is applied: 519
+Interval at which the populations are shaken: 258
+The intensity of the shaking: 0.72
+The distribution of the shaking: 58.82
 Interval at which the populations are reset: 0
-The intensity of the reset: 0.39
+The intensity of the reset: 0.24
 Number of threads to be used during parallel decoding: 1
-Last update generation: 2026
-Last update time: 299.978
+Last update generation: 4600
+Last update time: 300.007
 Largest number of generations between improvements: 1
-Total path relink time: 0.079484
-Total path relink calls: 3
-Improvements in the elite set: 1
-Best individual improvements: 2
+Total path relink time: 0.559605
+Total path relink calls: 8
+Improvements in the elite set: 0
+Best individual improvements: 0
 Total shakings calls: 0
 Total resets calls: 0
